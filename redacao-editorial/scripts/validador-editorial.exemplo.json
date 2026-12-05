@@ -1,0 +1,32 @@
+{
+  "_comentario": "Copie para validador-editorial.json na raiz do projeto (ou aponte VALIDADOR_CONFIG). Tudo é opcional: o que faltar usa o padrão neutro do script. Severidade de voz: FALHA, AVISO ou off.",
+
+  "dominios_proprios": ["exemplo.com"],
+
+  "limites": {"noticia": [600, 800], "verbete": [600, 900], "artigo": [1600, 2100]},
+
+  "termos_proibidos": ["solução completa", "imperdível", "revolucionári"],
+  "termos_aviso": ["repertório", "maturidade", "visão sistêmica", "não é sobre"],
+  "bordoes": ["Vale lembrar", "Em resumo", "Em suma"],
+
+  "travessao": "AVISO",
+  "aspas_retas": "AVISO",
+  "emoji": "AVISO",
+  "primeira_pessoa_plural": "off",
+  "primeira_pessoa_alternativa": "a gente",
+
+  "h2_final_noticia": "E agora",
+  "h2_verbete": 10,
+  "h2_artigo": [6, 8],
+  "artigo_exige_tabela": true,
+  "tags_noticia": [6, 10],
+  "min_fontes_noticia": 2,
+  "categoria_noticia_obrigatoria": true,
+  "min_links_internos_noticia": 2,
+
+  "impacto": "off",
+  "blocos": "auto",
+
+  "robo_403": ["openai.com", "sec.gov", "canva.com", "make.com", "tripadvisor.com", "medium.com",
+               "mckinsey.com", "mastercard.com", "apnews.com"]
+}
